@@ -1,0 +1,168 @@
+2026-12-21 10:55:34,433 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 10:57:19,164 - INFO - parser.py:158 - Translation started on ONNX model best
+2026-12-21 10:57:19,226 - INFO - parser.py:193 - Restored ONNX model best (completion time: 00:00:00.07)
+2026-12-21 10:57:22,273 - INFO - parser.py:216 - Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:03.12)
+2026-12-21 10:57:25,244 - INFO - onnx_translator.py:2656 - NMS structure of yolov6 (or equivalent architecture) was detected.
+2026-12-21 10:57:25,244 - INFO - onnx_translator.py:2658 - In order to use HailoRT post-processing capabilities, these end node names should be used: /model.23/cv3.0/cv3.0.2/Conv /model.23/cv2.0/cv2.0.2/Conv /model.23/cv3.1/cv3.1.2/Conv /model.23/cv2.1/cv2.1.2/Conv /model.23/cv3.2/cv3.2.2/Conv /model.23/cv2.2/cv2.2.2/Conv.
+2026-12-21 10:57:25,485 - INFO - parser.py:367 - Start nodes mapped from original model: 'images': 'best/input_layer1'.
+2026-12-21 10:57:25,485 - INFO - parser.py:368 - End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+2026-12-21 10:57:25,608 - INFO - parser.py:289 - Translation completed on ONNX model best (completion time: 00:00:06.46)
+2026-12-21 10:57:48,536 - INFO - client_runner.py:504 - Loading model script commands to best from string
+2026-12-21 10:57:48,956 - INFO - calib_set_generator.py:130 - Found model with 3 input channels, using real RGB images for calibration instead of sampling random data.
+2026-12-21 10:57:49,193 - IMPORTANT - sdk_backend.py:1133 - Starting Model Optimization
+2026-12-21 10:57:51,670 - INFO - mo_script_parser.py:91 - Model received quantization params from the hn
+2026-12-21 10:57:55,721 - INFO - algorithm_base.py:149 - MatmulDecompose skipped
+2026-12-21 10:57:55,812 - INFO - algorithm_base.py:152 - Starting Mixed Precision
+2026-12-21 10:57:56,239 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.43)
+2026-12-21 10:57:56,626 - INFO - algorithm_base.py:149 - LayerNorm Decomposition skipped
+2026-12-21 10:57:57,190 - INFO - algorithm_base.py:152 - Starting Statistics Collector
+2026-12-21 10:57:57,204 - INFO - stats_collection.py:89 - Using dataset with 64 entries for calibration
+2026-12-21 10:59:04,686 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Statistics Collector is done (completion time is 00:01:07.48)
+2026-12-21 10:59:05,821 - INFO - algorithm_base.py:152 - Starting Fix zp_comp Encoding
+2026-12-21 10:59:05,822 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+2026-12-21 10:59:05,823 - INFO - algorithm_base.py:152 - Starting Matmul Equalization
+2026-12-21 10:59:05,873 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.05)
+2026-12-21 10:59:05,873 - INFO - algorithm_base.py:152 - Starting MatmulDecomposeFix
+2026-12-21 10:59:05,873 - INFO - algorithm_base.py:168 - Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+2026-12-21 10:59:41,611 - INFO - algorithm_base.py:149 - Finetune encoding skipped
+2026-12-21 10:59:41,617 - INFO - algorithm_base.py:149 - Bias Correction skipped
+2026-12-21 10:59:41,626 - INFO - algorithm_base.py:149 - Adaround skipped
+2026-12-21 10:59:41,633 - INFO - algorithm_base.py:152 - Starting Quantization-Aware Fine-Tuning
+2026-12-21 10:59:41,683 - INFO - qft.py:332 - Using dataset with 1938 entries for finetune
+2026-12-21 11:05:32,365 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 11:06:31,698 - INFO - parser.py:158 - Translation started on ONNX model best
+2026-12-21 11:06:31,735 - INFO - parser.py:193 - Restored ONNX model best (completion time: 00:00:00.04)
+2026-12-21 11:06:32,136 - INFO - parser.py:216 - Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:00.44)
+2026-12-21 11:06:32,617 - INFO - onnx_translator.py:2656 - NMS structure of yolov6 (or equivalent architecture) was detected.
+2026-12-21 11:06:32,617 - INFO - onnx_translator.py:2658 - In order to use HailoRT post-processing capabilities, these end node names should be used: /model.23/cv3.0/cv3.0.2/Conv /model.23/cv2.0/cv2.0.2/Conv /model.23/cv3.1/cv3.1.2/Conv /model.23/cv2.1/cv2.1.2/Conv /model.23/cv3.2/cv3.2.2/Conv /model.23/cv2.2/cv2.2.2/Conv.
+2026-12-21 11:06:32,705 - INFO - parser.py:367 - Start nodes mapped from original model: 'images': 'best/input_layer1'.
+2026-12-21 11:06:32,706 - INFO - parser.py:368 - End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+2026-12-21 11:06:32,776 - INFO - parser.py:289 - Translation completed on ONNX model best (completion time: 00:00:01.08)
+2026-12-21 11:06:34,348 - INFO - client_runner.py:504 - Loading model script commands to best from string
+2026-12-21 11:06:34,792 - INFO - calib_set_generator.py:130 - Found model with 3 input channels, using real RGB images for calibration instead of sampling random data.
+2026-12-21 11:06:35,036 - IMPORTANT - sdk_backend.py:1133 - Starting Model Optimization
+2026-12-21 11:06:36,268 - INFO - mo_script_parser.py:91 - Model received quantization params from the hn
+2026-12-21 11:06:40,797 - INFO - algorithm_base.py:149 - MatmulDecompose skipped
+2026-12-21 11:06:40,901 - INFO - algorithm_base.py:152 - Starting Mixed Precision
+2026-12-21 11:06:41,352 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.45)
+2026-12-21 11:06:41,784 - INFO - algorithm_base.py:149 - LayerNorm Decomposition skipped
+2026-12-21 11:06:42,522 - INFO - algorithm_base.py:152 - Starting Statistics Collector
+2026-12-21 11:06:42,721 - INFO - stats_collection.py:89 - Using dataset with 64 entries for calibration
+2026-12-21 11:08:00,585 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Statistics Collector is done (completion time is 00:01:17.86)
+2026-12-21 11:08:01,803 - INFO - algorithm_base.py:152 - Starting Fix zp_comp Encoding
+2026-12-21 11:08:01,803 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+2026-12-21 11:08:01,804 - INFO - algorithm_base.py:152 - Starting Matmul Equalization
+2026-12-21 11:08:01,854 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.05)
+2026-12-21 11:08:01,854 - INFO - algorithm_base.py:152 - Starting MatmulDecomposeFix
+2026-12-21 11:08:01,854 - INFO - algorithm_base.py:168 - Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+2026-12-21 11:08:37,867 - INFO - algorithm_base.py:149 - Finetune encoding skipped
+2026-12-21 11:08:37,869 - INFO - algorithm_base.py:149 - Bias Correction skipped
+2026-12-21 11:08:37,878 - INFO - algorithm_base.py:149 - Adaround skipped
+2026-12-21 11:08:37,885 - INFO - algorithm_base.py:152 - Starting Quantization-Aware Fine-Tuning
+2026-12-21 11:08:37,930 - INFO - qft.py:332 - Using dataset with 1938 entries for finetune
+2026-12-21 11:16:25,849 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 11:17:23,145 - INFO - parser.py:158 - Translation started on ONNX model best
+2026-12-21 11:17:23,183 - INFO - parser.py:193 - Restored ONNX model best (completion time: 00:00:00.04)
+2026-12-21 11:17:23,581 - INFO - parser.py:216 - Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:00.44)
+2026-12-21 11:17:24,073 - INFO - onnx_translator.py:2656 - NMS structure of yolov6 (or equivalent architecture) was detected.
+2026-12-21 11:17:24,073 - INFO - onnx_translator.py:2658 - In order to use HailoRT post-processing capabilities, these end node names should be used: /model.23/cv3.0/cv3.0.2/Conv /model.23/cv2.0/cv2.0.2/Conv /model.23/cv3.1/cv3.1.2/Conv /model.23/cv2.1/cv2.1.2/Conv /model.23/cv3.2/cv3.2.2/Conv /model.23/cv2.2/cv2.2.2/Conv.
+2026-12-21 11:17:24,174 - INFO - parser.py:367 - Start nodes mapped from original model: 'images': 'best/input_layer1'.
+2026-12-21 11:17:24,174 - INFO - parser.py:368 - End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+2026-12-21 11:17:24,460 - INFO - parser.py:289 - Translation completed on ONNX model best (completion time: 00:00:01.31)
+2026-12-21 11:17:29,843 - INFO - client_runner.py:504 - Loading model script commands to best from string
+2026-12-21 11:17:30,247 - INFO - calib_set_generator.py:130 - Found model with 3 input channels, using real RGB images for calibration instead of sampling random data.
+2026-12-21 11:17:30,473 - IMPORTANT - sdk_backend.py:1133 - Starting Model Optimization
+2026-12-21 11:17:31,403 - INFO - mo_script_parser.py:91 - Model received quantization params from the hn
+2026-12-21 11:17:35,597 - INFO - algorithm_base.py:149 - MatmulDecompose skipped
+2026-12-21 11:17:35,692 - INFO - algorithm_base.py:152 - Starting Mixed Precision
+2026-12-21 11:17:36,119 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.43)
+2026-12-21 11:17:36,513 - INFO - algorithm_base.py:149 - LayerNorm Decomposition skipped
+2026-12-21 11:17:37,115 - INFO - algorithm_base.py:152 - Starting Statistics Collector
+2026-12-21 11:17:37,250 - INFO - stats_collection.py:89 - Using dataset with 64 entries for calibration
+2026-12-21 11:18:59,709 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Statistics Collector is done (completion time is 00:01:22.46)
+2026-12-21 11:19:00,886 - INFO - algorithm_base.py:152 - Starting Fix zp_comp Encoding
+2026-12-21 11:19:00,886 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+2026-12-21 11:19:00,887 - INFO - algorithm_base.py:152 - Starting Matmul Equalization
+2026-12-21 11:19:00,940 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.05)
+2026-12-21 11:19:00,940 - INFO - algorithm_base.py:152 - Starting MatmulDecomposeFix
+2026-12-21 11:19:00,940 - INFO - algorithm_base.py:168 - Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+2026-12-21 11:19:36,956 - INFO - algorithm_base.py:149 - Finetune encoding skipped
+2026-12-21 11:19:36,958 - INFO - algorithm_base.py:149 - Bias Correction skipped
+2026-12-21 11:19:36,968 - INFO - algorithm_base.py:149 - Adaround skipped
+2026-12-21 11:19:36,975 - INFO - algorithm_base.py:152 - Starting Quantization-Aware Fine-Tuning
+2026-12-21 11:19:37,023 - INFO - qft.py:332 - Using dataset with 1938 entries for finetune
+2026-12-21 11:28:46,291 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 11:29:32,980 - INFO - parser.py:158 - Translation started on ONNX model best
+2026-12-21 11:29:33,025 - INFO - parser.py:193 - Restored ONNX model best (completion time: 00:00:00.05)
+2026-12-21 11:29:35,211 - INFO - parser.py:216 - Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:02.23)
+2026-12-21 11:29:35,914 - INFO - onnx_translator.py:2656 - NMS structure of yolov6 (or equivalent architecture) was detected.
+2026-12-21 11:29:35,914 - INFO - onnx_translator.py:2658 - In order to use HailoRT post-processing capabilities, these end node names should be used: /model.23/cv3.0/cv3.0.2/Conv /model.23/cv2.0/cv2.0.2/Conv /model.23/cv3.1/cv3.1.2/Conv /model.23/cv2.1/cv2.1.2/Conv /model.23/cv3.2/cv3.2.2/Conv /model.23/cv2.2/cv2.2.2/Conv.
+2026-12-21 11:29:36,000 - INFO - parser.py:367 - Start nodes mapped from original model: 'images': 'best/input_layer1'.
+2026-12-21 11:29:36,000 - INFO - parser.py:368 - End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+2026-12-21 11:29:36,067 - INFO - parser.py:289 - Translation completed on ONNX model best (completion time: 00:00:03.09)
+2026-12-21 11:29:39,184 - INFO - client_runner.py:504 - Loading model script commands to best from string
+2026-12-21 11:29:39,644 - INFO - calib_set_generator.py:130 - Found model with 3 input channels, using real RGB images for calibration instead of sampling random data.
+2026-12-21 11:29:39,916 - IMPORTANT - sdk_backend.py:1133 - Starting Model Optimization
+2026-12-21 11:29:41,745 - INFO - mo_script_parser.py:91 - Model received quantization params from the hn
+2026-12-21 11:29:45,539 - INFO - algorithm_base.py:149 - MatmulDecompose skipped
+2026-12-21 11:29:45,634 - INFO - algorithm_base.py:152 - Starting Mixed Precision
+2026-12-21 11:29:46,392 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.76)
+2026-12-21 11:29:47,851 - INFO - algorithm_base.py:149 - LayerNorm Decomposition skipped
+2026-12-21 11:29:48,687 - INFO - algorithm_base.py:152 - Starting Statistics Collector
+2026-12-21 11:29:48,731 - INFO - stats_collection.py:89 - Using dataset with 64 entries for calibration
+2026-12-21 11:30:59,352 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Statistics Collector is done (completion time is 00:01:10.62)
+2026-12-21 11:31:00,657 - INFO - algorithm_base.py:152 - Starting Fix zp_comp Encoding
+2026-12-21 11:31:00,658 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+2026-12-21 11:31:00,658 - INFO - algorithm_base.py:152 - Starting Matmul Equalization
+2026-12-21 11:31:00,916 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.26)
+2026-12-21 11:31:00,917 - INFO - algorithm_base.py:152 - Starting MatmulDecomposeFix
+2026-12-21 11:31:00,917 - INFO - algorithm_base.py:168 - Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+2026-12-21 11:31:38,759 - INFO - algorithm_base.py:149 - Finetune encoding skipped
+2026-12-21 11:31:38,760 - INFO - algorithm_base.py:149 - Bias Correction skipped
+2026-12-21 11:31:38,769 - INFO - algorithm_base.py:149 - Adaround skipped
+2026-12-21 11:31:38,776 - INFO - algorithm_base.py:152 - Starting Quantization-Aware Fine-Tuning
+2026-12-21 11:31:38,821 - INFO - qft.py:332 - Using dataset with 1938 entries for finetune
+2026-12-21 11:40:05,884 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 11:42:35,363 - WARNING - __init__.py:56 - Cannot use graphviz, so no visualizations will be created
+2026-12-21 11:43:52,338 - INFO - parser.py:158 - Translation started on ONNX model best
+2026-12-21 11:43:52,608 - INFO - parser.py:193 - Restored ONNX model best (completion time: 00:00:00.27)
+2026-12-21 11:43:53,875 - INFO - parser.py:216 - Extracted ONNXRuntime meta-data for Hailo model (completion time: 00:00:01.54)
+2026-12-21 11:43:54,340 - INFO - onnx_translator.py:2656 - NMS structure of yolov6 (or equivalent architecture) was detected.
+2026-12-21 11:43:54,340 - INFO - onnx_translator.py:2658 - In order to use HailoRT post-processing capabilities, these end node names should be used: /model.23/cv3.0/cv3.0.2/Conv /model.23/cv2.0/cv2.0.2/Conv /model.23/cv3.1/cv3.1.2/Conv /model.23/cv2.1/cv2.1.2/Conv /model.23/cv3.2/cv3.2.2/Conv /model.23/cv2.2/cv2.2.2/Conv.
+2026-12-21 11:43:54,435 - INFO - parser.py:367 - Start nodes mapped from original model: 'images': 'best/input_layer1'.
+2026-12-21 11:43:54,435 - INFO - parser.py:368 - End nodes mapped from original model: '/model.23/cv2.0/cv2.0.2/Conv', '/model.23/cv2.1/cv2.1.2/Conv', '/model.23/cv2.2/cv2.2.2/Conv', '/model.23/cv3.0/cv3.0.2/Conv', '/model.23/cv3.1/cv3.1.2/Conv', '/model.23/cv3.2/cv3.2.2/Conv'.
+2026-12-21 11:43:54,504 - INFO - parser.py:289 - Translation completed on ONNX model best (completion time: 00:00:02.17)
+2026-12-21 11:44:10,070 - INFO - client_runner.py:504 - Loading model script commands to best from string
+2026-12-21 11:44:10,472 - INFO - calib_set_generator.py:130 - Found model with 3 input channels, using real RGB images for calibration instead of sampling random data.
+2026-12-21 11:44:10,697 - IMPORTANT - sdk_backend.py:1133 - Starting Model Optimization
+2026-12-21 11:44:14,130 - INFO - mo_script_parser.py:91 - Model received quantization params from the hn
+2026-12-21 11:44:17,527 - INFO - algorithm_base.py:149 - MatmulDecompose skipped
+2026-12-21 11:44:17,629 - INFO - algorithm_base.py:152 - Starting Mixed Precision
+2026-12-21 11:44:18,276 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Mixed Precision is done (completion time is 00:00:00.65)
+2026-12-21 11:44:18,507 - INFO - algorithm_base.py:149 - LayerNorm Decomposition skipped
+2026-12-21 11:44:19,129 - INFO - algorithm_base.py:152 - Starting Statistics Collector
+2026-12-21 11:44:19,211 - INFO - stats_collection.py:89 - Using dataset with 64 entries for calibration
+2026-12-21 11:45:43,616 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Statistics Collector is done (completion time is 00:01:24.41)
+2026-12-21 11:45:44,783 - INFO - algorithm_base.py:152 - Starting Fix zp_comp Encoding
+2026-12-21 11:45:44,784 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Fix zp_comp Encoding is done (completion time is 00:00:00.00)
+2026-12-21 11:45:44,802 - INFO - algorithm_base.py:152 - Starting Matmul Equalization
+2026-12-21 11:45:45,096 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Matmul Equalization is done (completion time is 00:00:00.29)
+2026-12-21 11:45:45,096 - INFO - algorithm_base.py:152 - Starting MatmulDecomposeFix
+2026-12-21 11:45:45,096 - INFO - algorithm_base.py:168 - Model Optimization Algorithm MatmulDecomposeFix is done (completion time is 00:00:00.00)
+2026-12-21 11:46:22,732 - INFO - algorithm_base.py:149 - Finetune encoding skipped
+2026-12-21 11:46:22,734 - INFO - algorithm_base.py:149 - Bias Correction skipped
+2026-12-21 11:46:22,743 - INFO - algorithm_base.py:149 - Adaround skipped
+2026-12-21 11:46:22,751 - INFO - algorithm_base.py:152 - Starting Quantization-Aware Fine-Tuning
+2026-12-21 11:46:22,798 - INFO - qft.py:332 - Using dataset with 1938 entries for finetune
+2026-12-21 13:13:06,555 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Quantization-Aware Fine-Tuning is done (completion time is 01:26:43.20)
+2026-12-21 13:13:26,631 - INFO - algorithm_base.py:152 - Starting Layer Noise Analysis
+2026-12-21 13:18:08,670 - INFO - algorithm_base.py:168 - Model Optimization Algorithm Layer Noise Analysis is done (completion time is 00:04:41.99)
+2026-12-21 13:18:08,861 - INFO - quant_checker.py:125 - Output layers signal-to-noise ratio (SNR): measures the quantization noise (higher is better)
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer1 SNR:	28.67 dB
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer3 SNR:	42.17 dB
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer5 SNR:	41.6 dB
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer2 SNR:	26.13 dB
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer4 SNR:	29.87 dB
+2026-12-21 13:18:08,863 - INFO - quant_checker.py:130 - 	best/output_layer6 SNR:	22.0 dB
+2026-12-21 13:18:15,784 - IMPORTANT - sdk_backend.py:1145 - Model Optimization is done
+2026-12-21 13:18:15,829 - INFO - hailo_tools_runner.py:510 - To achieve optimal performance, set the compiler_optimization_level to "max" by adding performance_param(compiler_optimization_level=max) to the model script. Note that this may increase compilation time.

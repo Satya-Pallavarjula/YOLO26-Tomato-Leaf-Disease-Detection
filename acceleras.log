@@ -1,0 +1,16 @@
+2026-12-21 10:55:11,426 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 10:59:06,775 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax1/act_op
+2026-12-21 10:59:26,172 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax2/act_op
+2026-12-21 11:05:13,579 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 11:08:02,776 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax1/act_op
+2026-12-21 11:08:22,207 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax2/act_op
+2026-12-21 11:16:09,322 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 11:19:01,959 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax1/act_op
+2026-12-21 11:19:21,822 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax2/act_op
+2026-12-21 11:28:30,166 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 11:31:02,298 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax1/act_op
+2026-12-21 11:31:22,705 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax2/act_op
+2026-12-21 11:39:35,620 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 11:42:27,895 - INFO - nvidia_smi_gpu_selector.py:39 - No GPU chosen, Selected GPU 0
+2026-12-21 11:45:46,474 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax1/act_op
+2026-12-21 11:46:07,032 - INFO - activation_op.py:1813 - activation fitting started for best/reduce_sum_softmax2/act_op

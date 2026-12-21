@@ -1,0 +1,37 @@
+description: Ultralytics YOLO26n model trained on /run/media/satya-pallavarjula/SSD/VS code/Leaf/datasets/tomato-leaf-disease-detectionv2icoco-c9e7c493/data.yaml
+author: Ultralytics
+date: "2026-12-21T11:42:26.766135+01:00"
+version: "8.4.251"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: healthy_leaf
+  1: Tomato_Yellow_Leaf_Curl_Virus
+  2: Tomato__Spider_Mites
+  3: Tomato___Bacterial_spot
+  4: Tomato___Early_blight
+  5: Tomato___Late_blight
+  6: Tomato___Leaf_Mold
+  7: Tomato___Septoria_leaf_spot
+  8: Tomato___Target_Spot
+  9: Tomato_mosaic_virus
+args:
+  data: /run/media/satya-pallavarjula/SSD/VS code/Leaf/datasets/tomato-leaf-disease-detectionv2icoco-c9e7c493/data.yaml
+  name: hailo8l
+  fraction: 512
+  conf: null
+  iou: 0.5
+  quantize: 8
+  simplify: true
+channels: 3
+end2end: false
+hailo_arch: hailo8l
+nms: false
+semantic_baked: false
