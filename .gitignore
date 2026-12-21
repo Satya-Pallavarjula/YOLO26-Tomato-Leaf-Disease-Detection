@@ -1,0 +1,30 @@
+# Datasets
+datasets/
+.ndjson-assets/
+
+# Training outputs
+runs/
+
+# Model weights
+*.pt
+*.onnx
+*.rpk
+*.engine
+
+# Log files
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+.env
